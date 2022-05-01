@@ -1,5 +1,7 @@
 Welcome to the 100-Days-Python wiki!
 
-[List Comprehension](https://github.com/vaskoninov/100-Days-Python/wiki/List-Comprehension)
+# [List Comprehension](https://github.com/vaskoninov/100-Days-Python/wiki/List-Comprehension)
 
-[Dictionary Comprehension](https://github.com/vaskoninov/100-Days-Python/wiki/Dictionary-Comprehension)
+# [Dictionary Comprehension](https://github.com/vaskoninov/100-Days-Python/wiki/Dictionary-Comprehension)
+
+# [Tkinter, *args, **kwargs](https://github.com/vaskoninov/100-Days-Python/wiki/Tkinter,-*args,-**kwargs)
