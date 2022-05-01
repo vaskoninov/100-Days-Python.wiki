@@ -4,6 +4,16 @@
 
 * Tkinter.pack()
 
+## Tkinter Layout managers - pack(), place(), grid()
+
+* pack() - packs each of the widgets next to each other; by default starts on the top and packs every widget below the previous one; it could be changed; it is quite difficult to define a precise position of a widget
+
+* place() - all about precise positioning with x an y values; the downside of place is that it is so specific
+
+* grid() - it imagines that the entire program is a grid of rows and columns
+    * easiest way is to start with the widget you want in the top left corner and for the next to define their positions on the grid
+    * you can't mix grid with pack
+
 # Optional Arguments inside functions (Advanced Arguments)
 
 ## Functions with default values
