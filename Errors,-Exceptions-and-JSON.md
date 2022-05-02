@@ -46,3 +46,8 @@ for post in facebook_posts:
 
 print(total_likes)
 ```
+
+# JSON
+* json.dump() - write data
+* json.load() - read data
+* json.update() - update data
