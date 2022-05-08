@@ -7,3 +7,5 @@ Welcome to the 100-Days-Python wiki!
 # [Tkinter, *args, **kwargs](https://github.com/vaskoninov/100-Days-Python/wiki/Tkinter,-*args,-**kwargs)
 
 # [Requests Lib and Environment Vars](https://github.com/vaskoninov/100-Days-Python/wiki/Requests)
+
+# [Errors, Exceptions, JSON](https://github.com/vaskoninov/100-Days-Python/wiki/Errors,-Exceptions-and-JSON)
